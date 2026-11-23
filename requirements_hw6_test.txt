@@ -1,0 +1,3 @@
+# Local API contract tests; not required by the deployed service.
+-r requirements_hw6.txt
+httpx>=0.27,<1

@@ -1,6 +1,5 @@
-# PCOM-01 — Homework 3: Updated npm Vulnerability Training Dataset
-
-This README documents the **updated Homework 3 dataset on the `main` branch** (November 9, 2026). The update preserves the official record schema and provides the corrected release-based prediction windows.
+# PCOM-01 — npm Vulnerability Prediction
+This repository includes the corrected Homework 3 dataset, the Homework 5 prediction baseline, and the Homework 6 automated prediction service. The dataset preserves the official record schema and corrected release-based prediction windows.
 
 **14,840 version records from 685 verified packages**, in the
 **224-column official record schema**, plus 20 separately defined numeric features.
@@ -80,3 +79,25 @@ python prediction/predict.py input.csv result.csv --fractional
 ```
 
 The output contains five nonnegative floating-point predictions for low, moderate, high, critical, and unknown severity vulnerabilities.
+
+## Homework 6 — Automated Prediction Service
+
+The Homework 6 prediction function applies training-derived soft saturation to
+an L2-regularized Poisson baseline. The service implements `GET /health` and
+`POST /predict`, accepts anonymous CSV input without PURL, and uploads a
+one-row prediction containing the five GHSA severity targets.
+
+- [Method, evaluation, API contract, and execution](README_HW6.md)
+- [Inference implementation](prediction/predict_hw6_softcap.py)
+- [Model artifact](prediction/model_hw6_softcap_candidate.json)
+- [Automated prediction API](hw6_api/main_softcap.py)
+- [Docker configuration](Dockerfile.hw6)
+- [Runtime dependencies](requirements_hw6.txt)
+- [Test dependencies](requirements_hw6_test.txt)
+
+Local API verification from the repository root:
+
+```bash
+python -m pip install -r requirements_hw6_test.txt
+python PCOM_HW6_softcap_api_smoke.py
+```
