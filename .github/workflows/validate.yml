@@ -20,8 +20,14 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      - name: Install HW7 test dependencies
+        run: python -m pip install -r requirements_hw7_test.txt
       - name: Unit and integration tests
-        run: python -B run.py test
+        run: |
+          python -B run.py test || {
+            cat reports/correction-tests.txt
+            exit 1
+          }
       - name: Validate committed corrected primary export
         run: python -B run.py validate-corrected
       - name: Validate committed records
