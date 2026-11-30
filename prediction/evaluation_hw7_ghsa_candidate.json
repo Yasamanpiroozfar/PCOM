@@ -1,0 +1,98 @@
+{
+  "experiment": "GHSA historical features only; no new source acquisition",
+  "source": "history/expanded/historical_examples.csv",
+  "cutoff_utc": "2026-07-01T00:00:00+00:00",
+  "feature_names": [
+    "log_prior_low",
+    "log_prior_moderate",
+    "log_prior_high",
+    "log_prior_critical",
+    "log_prior_unknown",
+    "log_recent_ghsa"
+  ],
+  "data_audit": {
+    "source_sha256": "96ad94d5bd39c376839abb6acd1feb27709b359ef31ca4afbea591e67d65dca6",
+    "total_rows": 3604,
+    "eligible_pre_cutoff_rows": 3604,
+    "excluded_future_outcomes": 0,
+    "eligible_packages": 630,
+    "positive_rows": 72,
+    "eligible_target_totals": {
+      "target_ghsa_low_count_90d": 24,
+      "target_ghsa_moderate_count_90d": 65,
+      "target_ghsa_high_count_90d": 39,
+      "target_ghsa_critical_count_90d": 9,
+      "target_ghsa_unknown_count_90d": 0
+    },
+    "earliest_eligible_origin": "2022-02-16T20:56:54.954000+00:00",
+    "latest_eligible_outcome_end": "2026-06-29T23:54:35.354000+00:00",
+    "source_snapshot_timestamps_audited": false
+  },
+  "validation_boundary": "2025-03-21T08:52:52.698000+00:00",
+  "training_rows": 1771,
+  "validation_rows": 268,
+  "validation_positive_rows": 5,
+  "reference_baselines": {
+    "zero": {
+      "mean_euclidean_distance": 0.023293435399698824,
+      "rmse_five": 0.07726674092862558,
+      "mae_five": 0.005970149253731343,
+      "max_prediction": 0.0
+    },
+    "training_mean": {
+      "mean_euclidean_distance": 0.03874369316080125,
+      "rmse_five": 0.07690256019359422,
+      "mae_five": 0.011283784353219785,
+      "max_prediction": 0.012987012987012988
+    }
+  },
+  "candidate_scores": {
+    "poisson_alpha_0.1_raw": {
+      "mean_euclidean_distance": 0.035216743594275256,
+      "rmse_five": 0.07356812617478822,
+      "mae_five": 0.010253579666220163,
+      "max_prediction": 0.32238772525103826
+    },
+    "poisson_alpha_0.1_softcap": {
+      "mean_euclidean_distance": 0.03522071808987001,
+      "rmse_five": 0.07358671015536843,
+      "mae_five": 0.010255141850524193,
+      "max_prediction": 0.31962419447328927
+    },
+    "poisson_alpha_1_raw": {
+      "mean_euclidean_distance": 0.03661409424779565,
+      "rmse_five": 0.07676754384315923,
+      "mae_five": 0.010661332133873252,
+      "max_prediction": 0.0190403729296482
+    },
+    "poisson_alpha_1_softcap": {
+      "mean_euclidean_distance": 0.03661400307789719,
+      "rmse_five": 0.07676754969519156,
+      "mae_five": 0.010661304851732755,
+      "max_prediction": 0.01903979771576366
+    },
+    "poisson_alpha_10_raw": {
+      "mean_euclidean_distance": 0.03669391718327456,
+      "rmse_five": 0.07689538149439089,
+      "mae_five": 0.010680242160412965,
+      "max_prediction": 0.011299488995102672
+    },
+    "poisson_alpha_10_softcap": {
+      "mean_euclidean_distance": 0.03669382474129793,
+      "rmse_five": 0.0768953822007174,
+      "mae_five": 0.01068021461998468,
+      "max_prediction": 0.011299368771532817
+    }
+  },
+  "selected_candidate": "poisson_alpha_0.1_raw",
+  "selected_candidate_outruns_zero_on_euclidean": false,
+  "limitations": [
+    "Registry metadata captured after cutoff helped select historical release anchors and cohort.",
+    "GHSA snapshot commit-date audit was executed separately; no new independent audit is performed here.",
+    "Retrospective historical npm metadata immutability has not been established.",
+    "The score uses few positive validation labels and is not a confirmed Compy scoring metric.",
+    "Model selection and repeated evaluation on this holdout limit generalization claims.",
+    "A non-winning candidate must not be deployed solely because it has a lower RMSE on this holdout.",
+    "Comparison does not infer the outcome of the next competition round."
+  ]
+}

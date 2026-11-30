@@ -1,0 +1,11 @@
+{
+  "source_rows": 3604,
+  "registry_capture_categories": {
+    "captured_at_or_after_cutoff": 3604
+  },
+  "packages_captured_at_or_after_cutoff": 630,
+  "packages_captured_after_forecast_origin_before_cutoff": 0,
+  "packages_with_unresolved_capture_timestamp": 0,
+  "reference_cutoff_utc": "2026-07-01T00:00:00+00:00",
+  "warning": "This checks when the registry response was captured, not whether individual values in that response existed at the forecast origin. Retrospective data are not certified leakage-free. The report does not audit npm download availability."
+}

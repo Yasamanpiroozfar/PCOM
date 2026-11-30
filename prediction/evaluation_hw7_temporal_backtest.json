@@ -1,0 +1,306 @@
+{
+  "purpose": "Exploratory rolling time-forward package-disjoint comparison, not official Compy scoring",
+  "cutoff": "2026-07-01T00:00:00+00:00",
+  "dataset_sha256": "96ad94d5bd39c376839abb6acd1feb27709b359ef31ca4afbea591e67d65dca6",
+  "folds": [
+    {
+      "test_start": "2023-10-01T00:00:00+00:00",
+      "test_stop_exclusive": "2024-03-29T00:00:00+00:00",
+      "train_rows": 662,
+      "train_packages": 342,
+      "test_rows": 110,
+      "test_packages": 91,
+      "train_positive_rows": 6,
+      "test_positive_rows": 0,
+      "status": "EVALUATED",
+      "scores": {
+        "zero": {
+          "mean_euclidean_distance": 0.0,
+          "rmse_five": 0.0,
+          "mae_five": 0.0,
+          "maximum_prediction": 0.0
+        },
+        "poisson_a0.1_raw": {
+          "mean_euclidean_distance": 0.008315837032524684,
+          "rmse_five": 0.0038287783044083003,
+          "mae_five": 0.0021854025182190067,
+          "maximum_prediction": 0.0237443853408867
+        },
+        "poisson_a0.1_softcap": {
+          "mean_euclidean_distance": 0.008315621018349813,
+          "rmse_five": 0.003828644829736657,
+          "mae_five": 0.002185357896948484,
+          "maximum_prediction": 0.023739924018472344
+        },
+        "poisson_a1_softcap": {
+          "mean_euclidean_distance": 0.010344866020374033,
+          "rmse_five": 0.004629634528583338,
+          "mae_five": 0.0026114663577991026,
+          "maximum_prediction": 0.012577052970334885
+        },
+        "ghsa_a0.1_softcap": {
+          "mean_euclidean_distance": 0.008224353545958163,
+          "rmse_five": 0.003736872969387757,
+          "mae_five": 0.00216790338009543,
+          "maximum_prediction": 0.01915794385519299
+        }
+      }
+    },
+    {
+      "test_start": "2024-04-01T00:00:00+00:00",
+      "test_stop_exclusive": "2024-09-28T00:00:00+00:00",
+      "train_rows": 1008,
+      "train_packages": 384,
+      "test_rows": 107,
+      "test_packages": 88,
+      "train_positive_rows": 14,
+      "test_positive_rows": 0,
+      "status": "EVALUATED",
+      "scores": {
+        "zero": {
+          "mean_euclidean_distance": 0.0,
+          "rmse_five": 0.0,
+          "mae_five": 0.0,
+          "maximum_prediction": 0.0
+        },
+        "poisson_a0.1_raw": {
+          "mean_euclidean_distance": 0.009250561032576798,
+          "rmse_five": 0.004381879884725484,
+          "mae_five": 0.0031352290585648997,
+          "maximum_prediction": 0.02818830815749833
+        },
+        "poisson_a0.1_softcap": {
+          "mean_euclidean_distance": 0.009250393345036915,
+          "rmse_five": 0.00438172070923291,
+          "mae_five": 0.0031351803803138754,
+          "maximum_prediction": 0.028180844567625637
+        },
+        "poisson_a1_softcap": {
+          "mean_euclidean_distance": 0.009653271083975175,
+          "rmse_five": 0.004318972164030524,
+          "mae_five": 0.0032599920837552143,
+          "maximum_prediction": 0.008738687609110656
+        },
+        "ghsa_a0.1_softcap": {
+          "mean_euclidean_distance": 0.008968670197873426,
+          "rmse_five": 0.004205304873093498,
+          "mae_five": 0.0030456415490677474,
+          "maximum_prediction": 0.02775581769385761
+        }
+      }
+    },
+    {
+      "test_start": "2024-10-01T00:00:00+00:00",
+      "test_stop_exclusive": "2025-03-30T00:00:00+00:00",
+      "train_rows": 1423,
+      "train_packages": 405,
+      "test_rows": 125,
+      "test_packages": 104,
+      "train_positive_rows": 28,
+      "test_positive_rows": 3,
+      "status": "EVALUATED",
+      "scores": {
+        "zero": {
+          "mean_euclidean_distance": 0.024,
+          "rmse_five": 0.06928203230275509,
+          "mae_five": 0.0048,
+          "maximum_prediction": 0.0
+        },
+        "poisson_a0.1_raw": {
+          "mean_euclidean_distance": 0.03594849368373333,
+          "rmse_five": 0.06859832719820486,
+          "mae_five": 0.009041696726494488,
+          "maximum_prediction": 0.052060590891910494
+        },
+        "poisson_a0.1_softcap": {
+          "mean_euclidean_distance": 0.035948292369782725,
+          "rmse_five": 0.06859833120711181,
+          "mae_five": 0.009041633385176672,
+          "maximum_prediction": 0.052048835737384634
+        },
+        "poisson_a1_softcap": {
+          "mean_euclidean_distance": 0.03684142234766405,
+          "rmse_five": 0.06892867433746196,
+          "mae_five": 0.009320209892886244,
+          "maximum_prediction": 0.013522703998320191
+        },
+        "ghsa_a0.1_softcap": {
+          "mean_euclidean_distance": 0.035524009530316245,
+          "rmse_five": 0.06861125622470846,
+          "mae_five": 0.008902666437254474,
+          "maximum_prediction": 0.051350983023911806
+        }
+      }
+    },
+    {
+      "test_start": "2025-04-01T00:00:00+00:00",
+      "test_stop_exclusive": "2025-09-28T00:00:00+00:00",
+      "train_rows": 1817,
+      "train_packages": 428,
+      "test_rows": 110,
+      "test_packages": 91,
+      "train_positive_rows": 38,
+      "test_positive_rows": 1,
+      "status": "EVALUATED",
+      "scores": {
+        "zero": {
+          "mean_euclidean_distance": 0.00909090909090909,
+          "rmse_five": 0.04264014327112209,
+          "mae_five": 0.0018181818181818182,
+          "maximum_prediction": 0.0
+        },
+        "poisson_a0.1_raw": {
+          "mean_euclidean_distance": 0.021562047264636806,
+          "rmse_five": 0.042711408546252834,
+          "mae_five": 0.006496552571636027,
+          "maximum_prediction": 0.04501330233769944
+        },
+        "poisson_a0.1_softcap": {
+          "mean_euclidean_distance": 0.021561909915857137,
+          "rmse_five": 0.04271138719433181,
+          "mae_five": 0.00649651099824717,
+          "maximum_prediction": 0.04500570339109294
+        },
+        "poisson_a1_softcap": {
+          "mean_euclidean_distance": 0.023734877024189163,
+          "rmse_five": 0.04286782217035448,
+          "mae_five": 0.007163134543217375,
+          "maximum_prediction": 0.01548527639609177
+        },
+        "ghsa_a0.1_softcap": {
+          "mean_euclidean_distance": 0.02197748466481594,
+          "rmse_five": 0.04262988673941872,
+          "mae_five": 0.006649521487667791,
+          "maximum_prediction": 0.044940197680109734
+        }
+      }
+    },
+    {
+      "test_start": "2025-10-01T00:00:00+00:00",
+      "test_stop_exclusive": "2026-03-30T00:00:00+00:00",
+      "train_rows": 2254,
+      "train_packages": 459,
+      "test_rows": 88,
+      "test_packages": 77,
+      "train_positive_rows": 45,
+      "test_positive_rows": 2,
+      "status": "EVALUATED",
+      "scores": {
+        "zero": {
+          "mean_euclidean_distance": 0.03214121732666125,
+          "rmse_five": 0.09534625892455922,
+          "mae_five": 0.00909090909090909,
+          "maximum_prediction": 0.0
+        },
+        "poisson_a0.1_raw": {
+          "mean_euclidean_distance": 0.04338267665397247,
+          "rmse_five": 0.0864265706084596,
+          "mae_five": 0.01318440177386062,
+          "maximum_prediction": 0.37908219768026225
+        },
+        "poisson_a0.1_softcap": {
+          "mean_euclidean_distance": 0.04338775267861899,
+          "rmse_five": 0.08644465540409912,
+          "mae_five": 0.013186484163815822,
+          "maximum_prediction": 0.3779513566559073
+        },
+        "poisson_a1_softcap": {
+          "mean_euclidean_distance": 0.045661818364122864,
+          "rmse_five": 0.09428480891897986,
+          "mae_five": 0.013952933620224275,
+          "maximum_prediction": 0.02551023110715661
+        },
+        "ghsa_a0.1_softcap": {
+          "mean_euclidean_distance": 0.045137315259036595,
+          "rmse_five": 0.08654999176376663,
+          "mae_five": 0.013619014752254946,
+          "maximum_prediction": 0.40853239358065846
+        }
+      }
+    },
+    {
+      "test_start": "2026-01-01T00:00:00+00:00",
+      "test_stop_exclusive": "2026-06-30T00:00:00+00:00",
+      "train_rows": 2476,
+      "train_packages": 470,
+      "test_rows": 47,
+      "test_packages": 47,
+      "train_positive_rows": 53,
+      "test_positive_rows": 2,
+      "status": "EVALUATED",
+      "scores": {
+        "zero": {
+          "mean_euclidean_distance": 0.060179300526514684,
+          "rmse_five": 0.13046561461068845,
+          "mae_five": 0.01702127659574468,
+          "maximum_prediction": 0.0
+        },
+        "poisson_a0.1_raw": {
+          "mean_euclidean_distance": 0.06971744557675194,
+          "rmse_five": 0.11901112775023277,
+          "mae_five": 0.021128128963378963,
+          "maximum_prediction": 0.2994746632806622
+        },
+        "poisson_a0.1_softcap": {
+          "mean_euclidean_distance": 0.06972476890126046,
+          "rmse_five": 0.11902661316305019,
+          "mae_five": 0.021130422464994258,
+          "maximum_prediction": 0.2989163648705796
+        },
+        "poisson_a1_softcap": {
+          "mean_euclidean_distance": 0.07419539359693,
+          "rmse_five": 0.1287562206226458,
+          "mae_five": 0.02227765177290821,
+          "maximum_prediction": 0.026683063376649066
+        },
+        "ghsa_a0.1_softcap": {
+          "mean_euclidean_distance": 0.06980260697660837,
+          "rmse_five": 0.11946722244219099,
+          "mae_five": 0.021116535628047783,
+          "maximum_prediction": 0.28864126108318106
+        }
+      }
+    }
+  ],
+  "pooled_evaluated_rows": 587,
+  "pooled_evaluated_positive_rows": 8,
+  "pooled_metrics": {
+    "zero": {
+      "mean_euclidean_distance": 0.016451199743598603,
+      "rmse_five": 0.06394205213053766,
+      "mae_five": 0.0040885860306643955,
+      "maximum_prediction": 0.0
+    },
+    "poisson_a0.1_raw": {
+      "mean_euclidean_distance": 0.027026123511579327,
+      "rmse_five": 0.060033558293604836,
+      "mae_five": 0.007792071682011677,
+      "maximum_prediction": 0.37908219768026225
+    },
+    "poisson_a0.1_softcap": {
+      "mean_euclidean_distance": 0.027027331194177634,
+      "rmse_five": 0.06003991402336819,
+      "mae_five": 0.007792528985660498,
+      "maximum_prediction": 0.3779513566559073
+    },
+    "poisson_a1_softcap": {
+      "mean_euclidean_distance": 0.02877729650671861,
+      "rmse_five": 0.06343182556937607,
+      "mae_five": 0.0082861316534767,
+      "maximum_prediction": 0.026683063376649066
+    },
+    "ghsa_a0.1_softcap": {
+      "mean_euclidean_distance": 0.02721491886940878,
+      "rmse_five": 0.06012158431727357,
+      "mae_five": 0.007835748140677503,
+      "maximum_prediction": 0.40853239358065846
+    }
+  },
+  "limitations": [
+    "Fold results reuse some packages in different periods and should not be treated as independent.",
+    "Model selection or modification informed by these folds can overfit them.",
+    "Registry and download features were acquired retrospectively, so this does not certify input availability at historical origins.",
+    "Historical anchor release dates differ from the fixed competition prediction origin.",
+    "This is not evidence of performance in an unseen competition round."
+  ]
+}

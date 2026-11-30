@@ -1,0 +1,87 @@
+{
+  "cutoff_utc": "2026-07-01T00:00:00Z",
+  "outcome_window_days": 90,
+  "source": "history/expanded/historical_examples.csv",
+  "cutoff_audit": {
+    "source_sha256": "96ad94d5bd39c376839abb6acd1feb27709b359ef31ca4afbea591e67d65dca6",
+    "total_rows": 3604,
+    "eligible_pre_cutoff_rows": 3604,
+    "excluded_future_outcomes": 0,
+    "eligible_packages": 630,
+    "positive_rows": 72,
+    "eligible_target_totals": {
+      "target_ghsa_low_count_90d": 24,
+      "target_ghsa_moderate_count_90d": 65,
+      "target_ghsa_high_count_90d": 39,
+      "target_ghsa_critical_count_90d": 9,
+      "target_ghsa_unknown_count_90d": 0
+    },
+    "earliest_eligible_origin": "2022-02-16T20:56:54.954000+00:00",
+    "latest_eligible_outcome_end": "2026-06-29T23:54:35.354000+00:00",
+    "source_snapshot_timestamps_audited": false
+  },
+  "validation_strategy": "time-forward holdout with 90-day label embargo and package-disjoint holdout",
+  "validation_start": "2025-03-21T08:52:52.698000+00:00",
+  "validation_training_rows": 1771,
+  "validation_rows": 268,
+  "validation_positive_rows": 5,
+  "validation_informative_for_selection": true,
+  "candidate_scores": {
+    "poisson_alpha_0.1_raw": {
+      "mean_euclidean_distance": 0.03466173081409655,
+      "rmse_five": 0.0733659238956758,
+      "mae_five": 0.010094227063044258,
+      "max_prediction": 0.32315205731132757
+    },
+    "poisson_alpha_0.1_softcap": {
+      "mean_euclidean_distance": 0.03466685495698845,
+      "rmse_five": 0.0733854594055307,
+      "mae_five": 0.010096026769178274,
+      "max_prediction": 0.3203689600416502
+    },
+    "poisson_alpha_1_raw": {
+      "mean_euclidean_distance": 0.036600505921611716,
+      "rmse_five": 0.0767524183432739,
+      "mae_five": 0.010657845175629815,
+      "max_prediction": 0.02003145449812817
+    },
+    "poisson_alpha_1_softcap": {
+      "mean_euclidean_distance": 0.03660041492497066,
+      "rmse_five": 0.0767524251950082,
+      "mae_five": 0.010657817934025239,
+      "max_prediction": 0.020030784707938103
+    },
+    "poisson_alpha_10_raw": {
+      "mean_euclidean_distance": 0.03669288774204641,
+      "rmse_five": 0.07689434757324924,
+      "mae_five": 0.010679992202793205,
+      "max_prediction": 0.011362047189967273
+    },
+    "poisson_alpha_10_softcap": {
+      "mean_euclidean_distance": 0.03669279532079872,
+      "rmse_five": 0.07689434830280287,
+      "mae_five": 0.010679964667069577,
+      "max_prediction": 0.0113619249585314
+    }
+  },
+  "reference_baselines": {
+    "zero": {
+      "mean_euclidean_distance": 0.023293435399698824,
+      "rmse_five": 0.07726674092862558,
+      "mae_five": 0.005970149253731343
+    },
+    "training_mean": {
+      "mean_euclidean_distance": 0.03874369316080125,
+      "rmse_five": 0.07690256019359422,
+      "mae_five": 0.011283784353219785
+    }
+  },
+  "selected": "poisson_alpha_0.1_raw",
+  "limitations": [
+    "Historical source acquisition is retrospective; this script validates outcome windows and hashes but not independent commit timestamps.",
+    "Time-forward holdout can be small due to rare positives. Selected validation metric is not confirmed as the Compy scoring function.",
+    "Only release-derived historical features are used, without optional additional live lookups.",
+    "Precomputed historical features must themselves be checked for lookahead or retrospective mutation before official use.",
+    "The previous HW6 model and its leaderboard score were not used for fitting or selection."
+  ]
+}

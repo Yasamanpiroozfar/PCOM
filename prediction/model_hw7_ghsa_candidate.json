@@ -1,0 +1,101 @@
+{
+  "schema_version": "PCOM-01 revised 2026-11-23",
+  "as_of_cutoff_utc": "2026-07-01T00:00:00Z",
+  "feature_names": [
+    "log_prior_low",
+    "log_prior_moderate",
+    "log_prior_high",
+    "log_prior_critical",
+    "log_prior_unknown",
+    "log_recent_ghsa"
+  ],
+  "severities": [
+    "low",
+    "moderate",
+    "high",
+    "critical",
+    "unknown"
+  ],
+  "means": [
+    0.01902759553771086,
+    0.0636689813644163,
+    0.0626749893114892,
+    0.007711308062407089,
+    0.0,
+    0.015074153248035635
+  ],
+  "medians": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "scales": [
+    0.14038227687862254,
+    0.2751434748157201,
+    0.2767142853787651,
+    0.07842701438380588,
+    1.0,
+    0.12445007951999046
+  ],
+  "weights": [
+    [
+      -5.254570506631053,
+      0.10455447979629616,
+      0.1054522663374937,
+      0.061349886887222184,
+      0.10764963360462605,
+      0.0,
+      0.0637005317943232
+    ],
+    [
+      -4.708278392023525,
+      0.012318685230705144,
+      0.2228400701801759,
+      0.1538133580819657,
+      0.02606227194080328,
+      0.0,
+      0.15434797722858137
+    ],
+    [
+      -5.0906796421454255,
+      0.12584274151227506,
+      0.16909012423951983,
+      0.11624678182003112,
+      0.044792103119291854,
+      0.0,
+      0.07902302130267107
+    ],
+    [
+      -6.346558994435344,
+      0.03548431094373957,
+      0.02980564875522684,
+      0.032834250595733375,
+      0.013101861651256543,
+      0.0,
+      0.03720879813352939
+    ],
+    null
+  ],
+  "alpha": 0.1,
+  "postprocess": {
+    "method": "none",
+    "caps": [
+      2.0,
+      7.0,
+      4.0,
+      2.0,
+      0.0
+    ]
+  },
+  "training_examples": 3604,
+  "training_packages": 630,
+  "latest_training_outcome_end": "2026-06-29T23:54:35.354000+00:00",
+  "feature_policy": "historical_ghsa_snapshot_only",
+  "provenance_note": "Only GHSA input features retained; original npm registry and release metadata were used by the historical dataset builder to define the cohort. No independent proof of historical npm metadata immutability.",
+  "training_dataset_sha256": "96ad94d5bd39c376839abb6acd1feb27709b359ef31ca4afbea591e67d65dca6",
+  "candidate_selection": "poisson_alpha_0.1_raw",
+  "source": "history/expanded/historical_examples.csv"
+}
