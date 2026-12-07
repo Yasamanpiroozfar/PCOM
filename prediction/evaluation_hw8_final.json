@@ -1,0 +1,309 @@
+{
+  "evaluation_samples": 2504,
+  "unique_samples": 2504,
+  "positive_samples": 56,
+  "folds": [
+    {
+      "start": "2023-10-01T00:00:00+00:00",
+      "stop": "2024-04-01T00:00:00+00:00",
+      "group": 0,
+      "training_samples": 662,
+      "test_samples": 113,
+      "positive_samples": 0
+    },
+    {
+      "start": "2023-10-01T00:00:00+00:00",
+      "stop": "2024-04-01T00:00:00+00:00",
+      "group": 1,
+      "training_samples": 718,
+      "test_samples": 92,
+      "positive_samples": 2
+    },
+    {
+      "start": "2023-10-01T00:00:00+00:00",
+      "stop": "2024-04-01T00:00:00+00:00",
+      "group": 2,
+      "training_samples": 679,
+      "test_samples": 107,
+      "positive_samples": 3
+    },
+    {
+      "start": "2023-10-01T00:00:00+00:00",
+      "stop": "2024-04-01T00:00:00+00:00",
+      "group": 3,
+      "training_samples": 705,
+      "test_samples": 98,
+      "positive_samples": 2
+    },
+    {
+      "start": "2023-10-01T00:00:00+00:00",
+      "stop": "2024-04-01T00:00:00+00:00",
+      "group": 4,
+      "training_samples": 720,
+      "test_samples": 89,
+      "positive_samples": 3
+    },
+    {
+      "start": "2024-04-01T00:00:00+00:00",
+      "stop": "2024-10-01T00:00:00+00:00",
+      "group": 0,
+      "training_samples": 1008,
+      "test_samples": 123,
+      "positive_samples": 0
+    },
+    {
+      "start": "2024-04-01T00:00:00+00:00",
+      "stop": "2024-10-01T00:00:00+00:00",
+      "group": 1,
+      "training_samples": 1082,
+      "test_samples": 99,
+      "positive_samples": 2
+    },
+    {
+      "start": "2024-04-01T00:00:00+00:00",
+      "stop": "2024-10-01T00:00:00+00:00",
+      "group": 2,
+      "training_samples": 1034,
+      "test_samples": 117,
+      "positive_samples": 3
+    },
+    {
+      "start": "2024-04-01T00:00:00+00:00",
+      "stop": "2024-10-01T00:00:00+00:00",
+      "group": 3,
+      "training_samples": 1062,
+      "test_samples": 102,
+      "positive_samples": 3
+    },
+    {
+      "start": "2024-04-01T00:00:00+00:00",
+      "stop": "2024-10-01T00:00:00+00:00",
+      "group": 4,
+      "training_samples": 1090,
+      "test_samples": 86,
+      "positive_samples": 2
+    },
+    {
+      "start": "2024-10-01T00:00:00+00:00",
+      "stop": "2025-04-01T00:00:00+00:00",
+      "group": 0,
+      "training_samples": 1423,
+      "test_samples": 130,
+      "positive_samples": 3
+    },
+    {
+      "start": "2024-10-01T00:00:00+00:00",
+      "stop": "2025-04-01T00:00:00+00:00",
+      "group": 1,
+      "training_samples": 1521,
+      "test_samples": 99,
+      "positive_samples": 0
+    },
+    {
+      "start": "2024-10-01T00:00:00+00:00",
+      "stop": "2025-04-01T00:00:00+00:00",
+      "group": 2,
+      "training_samples": 1443,
+      "test_samples": 120,
+      "positive_samples": 3
+    },
+    {
+      "start": "2024-10-01T00:00:00+00:00",
+      "stop": "2025-04-01T00:00:00+00:00",
+      "group": 3,
+      "training_samples": 1493,
+      "test_samples": 95,
+      "positive_samples": 3
+    },
+    {
+      "start": "2024-10-01T00:00:00+00:00",
+      "stop": "2025-04-01T00:00:00+00:00",
+      "group": 4,
+      "training_samples": 1528,
+      "test_samples": 105,
+      "positive_samples": 2
+    },
+    {
+      "start": "2025-04-01T00:00:00+00:00",
+      "stop": "2025-10-01T00:00:00+00:00",
+      "group": 0,
+      "training_samples": 1817,
+      "test_samples": 127,
+      "positive_samples": 1
+    },
+    {
+      "start": "2025-04-01T00:00:00+00:00",
+      "stop": "2025-10-01T00:00:00+00:00",
+      "group": 1,
+      "training_samples": 1937,
+      "test_samples": 110,
+      "positive_samples": 2
+    },
+    {
+      "start": "2025-04-01T00:00:00+00:00",
+      "stop": "2025-10-01T00:00:00+00:00",
+      "group": 2,
+      "training_samples": 1841,
+      "test_samples": 121,
+      "positive_samples": 3
+    },
+    {
+      "start": "2025-04-01T00:00:00+00:00",
+      "stop": "2025-10-01T00:00:00+00:00",
+      "group": 3,
+      "training_samples": 1908,
+      "test_samples": 95,
+      "positive_samples": 7
+    },
+    {
+      "start": "2025-04-01T00:00:00+00:00",
+      "stop": "2025-10-01T00:00:00+00:00",
+      "group": 4,
+      "training_samples": 1949,
+      "test_samples": 101,
+      "positive_samples": 0
+    },
+    {
+      "start": "2025-10-01T00:00:00+00:00",
+      "stop": "2026-01-01T00:00:00+00:00",
+      "group": 0,
+      "training_samples": 2254,
+      "test_samples": 47,
+      "positive_samples": 1
+    },
+    {
+      "start": "2025-10-01T00:00:00+00:00",
+      "stop": "2026-01-01T00:00:00+00:00",
+      "group": 1,
+      "training_samples": 2404,
+      "test_samples": 42,
+      "positive_samples": 2
+    },
+    {
+      "start": "2025-10-01T00:00:00+00:00",
+      "stop": "2026-01-01T00:00:00+00:00",
+      "group": 2,
+      "training_samples": 2293,
+      "test_samples": 45,
+      "positive_samples": 2
+    },
+    {
+      "start": "2025-10-01T00:00:00+00:00",
+      "stop": "2026-01-01T00:00:00+00:00",
+      "group": 3,
+      "training_samples": 2383,
+      "test_samples": 40,
+      "positive_samples": 1
+    },
+    {
+      "start": "2025-10-01T00:00:00+00:00",
+      "stop": "2026-01-01T00:00:00+00:00",
+      "group": 4,
+      "training_samples": 2422,
+      "test_samples": 37,
+      "positive_samples": 0
+    },
+    {
+      "start": "2026-01-01T00:00:00+00:00",
+      "stop": "2026-07-01T00:00:00+00:00",
+      "group": 0,
+      "training_samples": 2476,
+      "test_samples": 47,
+      "positive_samples": 2
+    },
+    {
+      "start": "2026-01-01T00:00:00+00:00",
+      "stop": "2026-07-01T00:00:00+00:00",
+      "group": 1,
+      "training_samples": 2634,
+      "test_samples": 26,
+      "positive_samples": 0
+    },
+    {
+      "start": "2026-01-01T00:00:00+00:00",
+      "stop": "2026-07-01T00:00:00+00:00",
+      "group": 2,
+      "training_samples": 2522,
+      "test_samples": 29,
+      "positive_samples": 1
+    },
+    {
+      "start": "2026-01-01T00:00:00+00:00",
+      "stop": "2026-07-01T00:00:00+00:00",
+      "group": 3,
+      "training_samples": 2625,
+      "test_samples": 29,
+      "positive_samples": 3
+    },
+    {
+      "start": "2026-01-01T00:00:00+00:00",
+      "stop": "2026-07-01T00:00:00+00:00",
+      "group": 4,
+      "training_samples": 2659,
+      "test_samples": 33,
+      "positive_samples": 0
+    }
+  ],
+  "baseline_sha256": "96ad94d5bd39c376839abb6acd1feb27709b359ef31ca4afbea591e67d65dca6",
+  "aligned_sha256": "6cc976aad569618b5612aa081d1eddfaeb859583e6d95cc1c9fb1efc1db95c46",
+  "recovered_sha256": "10f956700f96f86e40eacdfd9eaa6d5083845a42e30e162961dc57c721435a40",
+  "evaluation_policy": "Common corrected targets and recovered test features; package-disjoint temporal folds",
+  "models": {
+    "Zero": {
+      "mean_euclidean_distance": 0.03718405097350776,
+      "rmse_five": 0.13931599221518312,
+      "mae_five": 0.009185303514376996,
+      "maximum_prediction": 0.0,
+      "positive_mean_euclidean": 1.66265827924399,
+      "negative_mean_euclidean": 0.0
+    },
+    "HW7_Poisson": {
+      "mean_euclidean_distance": 0.04567034310229175,
+      "rmse_five": 0.1268777429078683,
+      "mae_five": 0.012385521975959497,
+      "maximum_prediction": 3.9837923427361637,
+      "positive_mean_euclidean": 1.5505117201314893,
+      "negative_mean_euclidean": 0.011245867157179384
+    },
+    "Aligned_Hurdle_Partial": {
+      "mean_euclidean_distance": 0.04434931853175425,
+      "rmse_five": 0.12948182315089674,
+      "mae_five": 0.011869112315830698,
+      "maximum_prediction": 1.3524290620120618,
+      "positive_mean_euclidean": 1.5404957163559574,
+      "negative_mean_euclidean": 0.010123747339697325
+    },
+    "Recovered_Poisson": {
+      "mean_euclidean_distance": 0.04459347732446503,
+      "rmse_five": 0.1271055631766301,
+      "mae_five": 0.012052031113855385,
+      "maximum_prediction": 3.9831317553511836,
+      "positive_mean_euclidean": 1.555077856418332,
+      "negative_mean_euclidean": 0.010039913096827547
+    },
+    "Recovered_Hurdle": {
+      "mean_euclidean_distance": 0.04544139922106402,
+      "rmse_five": 0.1297352137548246,
+      "mae_five": 0.012186953256049486,
+      "maximum_prediction": 1.3452688032916649,
+      "positive_mean_euclidean": 1.546186102167162,
+      "negative_mean_euclidean": 0.011110638042558504
+    },
+    "Recovered_Hurdle_RiskFeatures": {
+      "mean_euclidean_distance": 0.044896387833178154,
+      "rmse_five": 0.13164022186511806,
+      "mae_five": 0.012208298116513147,
+      "maximum_prediction": 1.132210013158798,
+      "positive_mean_euclidean": 1.5589624022885977,
+      "negative_mean_euclidean": 0.010260890770472481
+    },
+    "Recovered_XGBoost": {
+      "mean_euclidean_distance": 0.04333496579899433,
+      "rmse_five": 0.13715853724526877,
+      "mae_five": 0.011163861118221596,
+      "maximum_prediction": 0.43759825825691223,
+      "positive_mean_euclidean": 1.6312611618937443,
+      "negative_mean_euclidean": 0.007009856738003324
+    }
+  }
+}

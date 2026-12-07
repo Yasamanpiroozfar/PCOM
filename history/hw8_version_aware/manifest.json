@@ -1,0 +1,99 @@
+{
+  "examples": 3604,
+  "dataset_sha256": "6cc976aad569618b5612aa081d1eddfaeb859583e6d95cc1c9fb1efc1db95c46",
+  "input_dataset_sha256": "f5a8224c4af40db29e637a8023ac3a9b13ed46b859d7e00bcc1eeba5a0e1a1d6",
+  "audit_sha256": "c876d88ea69130cbe8d7809f542af71e7d9358e5127bbda264e2a49cf7ba735a",
+  "original_evidence_sha256": "6575edc838283ba6111ebb476664cc2964eb1ac5a048c24c3471b8779d821e5c",
+  "corrected_evidence_sha256": "74bf5399f1f165ad50ddf1c2d2954998d839056e4b34682bafd77bf429723016",
+  "target_definition": "Distinct new GHSAs affecting at least one eligible stable release published by the historical forecast origin",
+  "removed_advisories": 8,
+  "changed_rows": 7,
+  "severity_totals_before": {
+    "low": 24,
+    "moderate": 65,
+    "high": 39,
+    "critical": 9,
+    "unknown": 0
+  },
+  "severity_totals_after": {
+    "low": 22,
+    "moderate": 61,
+    "high": 37,
+    "critical": 9,
+    "unknown": 0
+  },
+  "positive_examples_before": 72,
+  "positive_examples_after": 68,
+  "features_unchanged": true,
+  "input_dataset_unchanged": true,
+  "limitations": [
+    "Historical release-origin prediction windows retained.",
+    "Competition aggregation semantics require confirmation."
+  ],
+  "removed_advisory_details": [
+    {
+      "package": "@azure/msal-node",
+      "origin": "2024-03-27T19:20:18.001Z",
+      "ghsa_id": "GHSA-m5vv-6r4h-3vj9",
+      "severity": "moderate",
+      "eligible_versions": 25,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "better-auth",
+      "origin": "2025-09-30T18:23:46.067Z",
+      "ghsa_id": "GHSA-wmjr-v86c-m9jj",
+      "severity": "low",
+      "eligible_versions": 130,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "express",
+      "origin": "2022-10-08T20:14:32.495Z",
+      "ghsa_id": "GHSA-hrpp-h998-j3pp",
+      "severity": "high",
+      "eligible_versions": 4,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "express",
+      "origin": "2024-09-10T04:40:34.348Z",
+      "ghsa_id": "GHSA-cm5g-3pgc-8rg4",
+      "severity": "moderate",
+      "eligible_versions": 6,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "express",
+      "origin": "2024-09-10T04:40:34.348Z",
+      "ghsa_id": "GHSA-jj78-5fmv-mv28",
+      "severity": "low",
+      "eligible_versions": 6,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-xh87-mx6m-69f3",
+      "severity": "high",
+      "eligible_versions": 56,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "markdown-it",
+      "origin": "2026-02-11T03:49:52.301Z",
+      "ghsa_id": "GHSA-38c4-r59v-3vqw",
+      "severity": "moderate",
+      "eligible_versions": 1,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "markdown-to-jsx",
+      "origin": "2024-08-18T16:24:03.183Z",
+      "ghsa_id": "GHSA-4wx3-54gh-9fr9",
+      "severity": "moderate",
+      "eligible_versions": 9,
+      "status": "NO_MATCH"
+    }
+  ]
+}

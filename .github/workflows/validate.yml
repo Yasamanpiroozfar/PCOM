@@ -20,8 +20,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
-      - name: Install HW7 test dependencies
-        run: python -m pip install -r requirements_hw7_test.txt
+      - name: Install HW8 test dependencies
+        run: python -m pip install -r requirements_hw8_test.txt
       - name: Unit and integration tests
         run: |
           python -B run.py test || {

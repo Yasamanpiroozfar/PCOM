@@ -1,0 +1,17 @@
+{
+  "examples": 3604,
+  "dataset_sha256": "c1f15c85508f3252548504d7bdbe4891acc7bc1da3995803854677a217ac90a8",
+  "input_dataset_sha256": "f5a8224c4af40db29e637a8023ac3a9b13ed46b859d7e00bcc1eeba5a0e1a1d6",
+  "recovered_examples": 2528,
+  "remaining_missing": 0,
+  "target_labels_unchanged": true,
+  "non_download_fields_unchanged": true,
+  "download_statistics": {
+    "cache_hits": 177,
+    "fully_covered_spans_skipped": 500,
+    "http_requests": 1720,
+    "new_cached_spans": 1705,
+    "rate_limited_responses": 15
+  },
+  "failures": []
+}

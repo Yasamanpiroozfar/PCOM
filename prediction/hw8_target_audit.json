@@ -1,0 +1,1116 @@
+{
+  "positive_examples": 72,
+  "audited_advisories": 137,
+  "results": {
+    "MATCH": 129,
+    "NO_MATCH": 8
+  },
+  "severity_results": {
+    "moderate_MATCH": 61,
+    "high_MATCH": 37,
+    "moderate_NO_MATCH": 4,
+    "low_MATCH": 22,
+    "critical_MATCH": 9,
+    "low_NO_MATCH": 2,
+    "high_NO_MATCH": 2
+  },
+  "failures": [],
+  "details": [
+    {
+      "package": "@angular/core",
+      "origin": "2026-03-25T22:42:36.541Z",
+      "ghsa_id": "GHSA-692r-grfm-v8x7",
+      "severity": "moderate",
+      "eligible_versions": 81,
+      "status": "MATCH"
+    },
+    {
+      "package": "@angular/core",
+      "origin": "2026-03-25T22:42:36.541Z",
+      "ghsa_id": "GHSA-f3m7-gqxr-g87x",
+      "severity": "moderate",
+      "eligible_versions": 81,
+      "status": "MATCH"
+    },
+    {
+      "package": "@angular/core",
+      "origin": "2026-03-25T22:42:36.541Z",
+      "ghsa_id": "GHSA-rgjc-h3x7-9mwg",
+      "severity": "high",
+      "eligible_versions": 81,
+      "status": "MATCH"
+    },
+    {
+      "package": "@azure/msal-node",
+      "origin": "2024-03-27T19:20:18.001Z",
+      "ghsa_id": "GHSA-m5vv-6r4h-3vj9",
+      "severity": "moderate",
+      "eligible_versions": 25,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "@eslint/plugin-kit",
+      "origin": "2024-08-30T14:46:18.085Z",
+      "ghsa_id": "GHSA-7q7g-4xm8-89cq",
+      "severity": "low",
+      "eligible_versions": 2,
+      "status": "MATCH"
+    },
+    {
+      "package": "@eslint/plugin-kit",
+      "origin": "2025-06-25T14:04:35.909Z",
+      "ghsa_id": "GHSA-xffm-g5w8-qvg7",
+      "severity": "low",
+      "eligible_versions": 13,
+      "status": "MATCH"
+    },
+    {
+      "package": "@react-native-community/cli",
+      "origin": "2025-09-09T07:47:24.436Z",
+      "ghsa_id": "GHSA-399j-vxmf-hjvr",
+      "severity": "critical",
+      "eligible_versions": 19,
+      "status": "MATCH"
+    },
+    {
+      "package": "@remix-run/router",
+      "origin": "2025-11-13T19:07:27.646Z",
+      "ghsa_id": "GHSA-2w69-qvjg-hvjx",
+      "severity": "high",
+      "eligible_versions": 4,
+      "status": "MATCH"
+    },
+    {
+      "package": "@strapi/database",
+      "origin": "2023-06-28T14:54:45.679Z",
+      "ghsa_id": "GHSA-9xg4-3qfm-9w8f",
+      "severity": "high",
+      "eligible_versions": 50,
+      "status": "MATCH"
+    },
+    {
+      "package": "@strapi/database",
+      "origin": "2023-06-28T14:54:45.679Z",
+      "ghsa_id": "GHSA-chmr-rg2f-9jmf",
+      "severity": "moderate",
+      "eligible_versions": 50,
+      "status": "MATCH"
+    },
+    {
+      "package": "axios",
+      "origin": "2023-09-26T18:22:12.460Z",
+      "ghsa_id": "GHSA-wf5p-g6vw-rhxx",
+      "severity": "moderate",
+      "eligible_versions": 22,
+      "status": "MATCH"
+    },
+    {
+      "package": "axios",
+      "origin": "2024-05-21T16:58:04.163Z",
+      "ghsa_id": "GHSA-8hc4-vh64-cxmj",
+      "severity": "high",
+      "eligible_versions": 16,
+      "status": "MATCH"
+    },
+    {
+      "package": "better-auth",
+      "origin": "2024-12-30T10:55:19.927Z",
+      "ghsa_id": "GHSA-8jhw-6pjj-8723",
+      "severity": "high",
+      "eligible_versions": 91,
+      "status": "MATCH"
+    },
+    {
+      "package": "better-auth",
+      "origin": "2024-12-30T10:55:19.927Z",
+      "ghsa_id": "GHSA-9x4v-xfq5-m8x5",
+      "severity": "critical",
+      "eligible_versions": 91,
+      "status": "MATCH"
+    },
+    {
+      "package": "better-auth",
+      "origin": "2024-12-30T10:55:19.927Z",
+      "ghsa_id": "GHSA-hjpm-7mrm-26w8",
+      "severity": "moderate",
+      "eligible_versions": 91,
+      "status": "MATCH"
+    },
+    {
+      "package": "better-auth",
+      "origin": "2024-12-30T10:55:19.927Z",
+      "ghsa_id": "GHSA-vp58-j275-797x",
+      "severity": "critical",
+      "eligible_versions": 91,
+      "status": "MATCH"
+    },
+    {
+      "package": "better-auth",
+      "origin": "2025-06-28T06:42:57.774Z",
+      "ghsa_id": "GHSA-36rg-gfq2-3h56",
+      "severity": "low",
+      "eligible_versions": 117,
+      "status": "MATCH"
+    },
+    {
+      "package": "better-auth",
+      "origin": "2025-09-30T18:23:46.067Z",
+      "ghsa_id": "GHSA-569q-mpph-wgww",
+      "severity": "low",
+      "eligible_versions": 130,
+      "status": "MATCH"
+    },
+    {
+      "package": "better-auth",
+      "origin": "2025-09-30T18:23:46.067Z",
+      "ghsa_id": "GHSA-99h5-pjcv-gr6v",
+      "severity": "high",
+      "eligible_versions": 130,
+      "status": "MATCH"
+    },
+    {
+      "package": "better-auth",
+      "origin": "2025-09-30T18:23:46.067Z",
+      "ghsa_id": "GHSA-wmjr-v86c-m9jj",
+      "severity": "low",
+      "eligible_versions": 130,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "better-auth",
+      "origin": "2025-09-30T18:23:46.067Z",
+      "ghsa_id": "GHSA-x732-6j76-qmhm",
+      "severity": "high",
+      "eligible_versions": 130,
+      "status": "MATCH"
+    },
+    {
+      "package": "elysia",
+      "origin": "2025-09-29T13:37:42.359Z",
+      "ghsa_id": "GHSA-8vch-m3f4-q8jf",
+      "severity": "high",
+      "eligible_versions": 68,
+      "status": "MATCH"
+    },
+    {
+      "package": "elysia",
+      "origin": "2025-09-29T13:37:42.359Z",
+      "ghsa_id": "GHSA-hxj9-33pp-j2cc",
+      "severity": "critical",
+      "eligible_versions": 68,
+      "status": "MATCH"
+    },
+    {
+      "package": "elysia",
+      "origin": "2026-03-16T22:28:40.003Z",
+      "ghsa_id": "GHSA-8hq9-phh3-p2wp",
+      "severity": "moderate",
+      "eligible_versions": 51,
+      "status": "MATCH"
+    },
+    {
+      "package": "esbuild",
+      "origin": "2024-12-20T17:57:44.621Z",
+      "ghsa_id": "GHSA-67mh-4wv8-2f99",
+      "severity": "moderate",
+      "eligible_versions": 16,
+      "status": "MATCH"
+    },
+    {
+      "package": "express",
+      "origin": "2022-10-08T20:14:32.495Z",
+      "ghsa_id": "GHSA-hrpp-h998-j3pp",
+      "severity": "high",
+      "eligible_versions": 4,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "express",
+      "origin": "2024-03-25T14:30:36.103Z",
+      "ghsa_id": "GHSA-rv95-896h-c2vc",
+      "severity": "moderate",
+      "eligible_versions": 4,
+      "status": "MATCH"
+    },
+    {
+      "package": "express",
+      "origin": "2024-09-10T04:40:34.348Z",
+      "ghsa_id": "GHSA-cm5g-3pgc-8rg4",
+      "severity": "moderate",
+      "eligible_versions": 6,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "express",
+      "origin": "2024-09-10T04:40:34.348Z",
+      "ghsa_id": "GHSA-jj78-5fmv-mv28",
+      "severity": "low",
+      "eligible_versions": 6,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "express",
+      "origin": "2024-09-10T04:40:34.348Z",
+      "ghsa_id": "GHSA-qw6h-vgh9-j6wx",
+      "severity": "low",
+      "eligible_versions": 6,
+      "status": "MATCH"
+    },
+    {
+      "package": "fast-xml-parser",
+      "origin": "2025-12-12T05:24:13.930Z",
+      "ghsa_id": "GHSA-37qj-frw5-hhjh",
+      "severity": "high",
+      "eligible_versions": 23,
+      "status": "MATCH"
+    },
+    {
+      "package": "fast-xml-parser",
+      "origin": "2025-12-12T05:24:13.930Z",
+      "ghsa_id": "GHSA-fj3w-jwp8-x2g3",
+      "severity": "low",
+      "eligible_versions": 23,
+      "status": "MATCH"
+    },
+    {
+      "package": "fast-xml-parser",
+      "origin": "2025-12-12T05:24:13.930Z",
+      "ghsa_id": "GHSA-jmr7-xgp7-cmfj",
+      "severity": "high",
+      "eligible_versions": 23,
+      "status": "MATCH"
+    },
+    {
+      "package": "fast-xml-parser",
+      "origin": "2025-12-12T05:24:13.930Z",
+      "ghsa_id": "GHSA-m7jm-9gc2-mpf2",
+      "severity": "critical",
+      "eligible_versions": 23,
+      "status": "MATCH"
+    },
+    {
+      "package": "fastify",
+      "origin": "2022-11-21T14:41:50.203Z",
+      "ghsa_id": "GHSA-3fjj-p79j-c9hh",
+      "severity": "moderate",
+      "eligible_versions": 34,
+      "status": "MATCH"
+    },
+    {
+      "package": "fastify",
+      "origin": "2025-03-25T20:21:35.562Z",
+      "ghsa_id": "GHSA-mg2h-6x62-wpwc",
+      "severity": "high",
+      "eligible_versions": 9,
+      "status": "MATCH"
+    },
+    {
+      "package": "fastify",
+      "origin": "2026-03-23T10:31:05.362Z",
+      "ghsa_id": "GHSA-247c-9743-5963",
+      "severity": "high",
+      "eligible_versions": 20,
+      "status": "MATCH"
+    },
+    {
+      "package": "fastify",
+      "origin": "2026-03-23T10:31:05.362Z",
+      "ghsa_id": "GHSA-444r-cwp2-x5xf",
+      "severity": "moderate",
+      "eligible_versions": 20,
+      "status": "MATCH"
+    },
+    {
+      "package": "follow-redirects",
+      "origin": "2023-12-30T17:28:04.328Z",
+      "ghsa_id": "GHSA-cxjh-pqwp-8mfp",
+      "severity": "moderate",
+      "eligible_versions": 2,
+      "status": "MATCH"
+    },
+    {
+      "package": "follow-redirects",
+      "origin": "2023-12-30T17:28:04.328Z",
+      "ghsa_id": "GHSA-jchw-25xp-jwwc",
+      "severity": "moderate",
+      "eligible_versions": 2,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2023-09-30T13:04:48.219Z",
+      "ghsa_id": "GHSA-f6gv-hh8j-q8vq",
+      "severity": "moderate",
+      "eligible_versions": 79,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2024-03-31T09:54:39.135Z",
+      "ghsa_id": "GHSA-3mpf-rcc7-5347",
+      "severity": "moderate",
+      "eligible_versions": 99,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2024-06-29T22:55:45.264Z",
+      "ghsa_id": "GHSA-rpfr-3m35-5vx5",
+      "severity": "moderate",
+      "eligible_versions": 121,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-06-24T22:46:53.439Z",
+      "ghsa_id": "GHSA-92vj-g62v-jqhh",
+      "severity": "moderate",
+      "eligible_versions": 52,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-06-24T22:46:53.439Z",
+      "ghsa_id": "GHSA-9hp6-4448-45g2",
+      "severity": "high",
+      "eligible_versions": 52,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-09-26T23:43:59.369Z",
+      "ghsa_id": "GHSA-m732-5p4w-x69g",
+      "severity": "high",
+      "eligible_versions": 52,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-09-26T23:43:59.369Z",
+      "ghsa_id": "GHSA-q7jf-gf43-6x6p",
+      "severity": "moderate",
+      "eligible_versions": 52,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-3vhc-576x-3qv4",
+      "severity": "high",
+      "eligible_versions": 56,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-5pq2-9x2x-5p6w",
+      "severity": "moderate",
+      "eligible_versions": 56,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-6wqw-2p9w-4vw4",
+      "severity": "moderate",
+      "eligible_versions": 56,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-9r54-q6cx-xmh5",
+      "severity": "moderate",
+      "eligible_versions": 56,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-f67f-6cw9-8mq4",
+      "severity": "high",
+      "eligible_versions": 56,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-gq3j-xvxp-8hrf",
+      "severity": "low",
+      "eligible_versions": 56,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-p6xx-57qc-3wxr",
+      "severity": "moderate",
+      "eligible_versions": 56,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-q5qw-h33p-qvwr",
+      "severity": "high",
+      "eligible_versions": 56,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-r354-f388-2fhh",
+      "severity": "moderate",
+      "eligible_versions": 56,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-v8w9-8mx6-g223",
+      "severity": "moderate",
+      "eligible_versions": 56,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-w332-q679-j88p",
+      "severity": "moderate",
+      "eligible_versions": 56,
+      "status": "MATCH"
+    },
+    {
+      "package": "hono",
+      "origin": "2025-12-26T09:33:32.745Z",
+      "ghsa_id": "GHSA-xh87-mx6m-69f3",
+      "severity": "high",
+      "eligible_versions": 56,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "jquery-validation",
+      "origin": "2022-07-01T15:22:37.853Z",
+      "ghsa_id": "GHSA-ffmh-x56j-9rc3",
+      "severity": "high",
+      "eligible_versions": 2,
+      "status": "MATCH"
+    },
+    {
+      "package": "koa",
+      "origin": "2025-02-27T05:48:50.745Z",
+      "ghsa_id": "GHSA-x2rg-q646-7m2v",
+      "severity": "moderate",
+      "eligible_versions": 5,
+      "status": "MATCH"
+    },
+    {
+      "package": "koa",
+      "origin": "2025-07-27T07:35:10.247Z",
+      "ghsa_id": "GHSA-g8mr-fgfg-5qpc",
+      "severity": "moderate",
+      "eligible_versions": 7,
+      "status": "MATCH"
+    },
+    {
+      "package": "koa",
+      "origin": "2025-07-27T07:35:10.247Z",
+      "ghsa_id": "GHSA-jgmv-j7ww-jx2x",
+      "severity": "low",
+      "eligible_versions": 7,
+      "status": "MATCH"
+    },
+    {
+      "package": "markdown-it",
+      "origin": "2026-02-11T03:49:52.301Z",
+      "ghsa_id": "GHSA-38c4-r59v-3vqw",
+      "severity": "moderate",
+      "eligible_versions": 1,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "markdown-link-extractor",
+      "origin": "2022-05-04T13:47:52.718Z",
+      "ghsa_id": "GHSA-mmh6-m7v9-5956",
+      "severity": "low",
+      "eligible_versions": 8,
+      "status": "MATCH"
+    },
+    {
+      "package": "markdown-to-jsx",
+      "origin": "2024-08-18T16:24:03.183Z",
+      "ghsa_id": "GHSA-4wx3-54gh-9fr9",
+      "severity": "moderate",
+      "eligible_versions": 9,
+      "status": "NO_MATCH"
+    },
+    {
+      "package": "mysql2",
+      "origin": "2024-03-26T06:46:58.548Z",
+      "ghsa_id": "GHSA-49j4-86m8-q2jw",
+      "severity": "moderate",
+      "eligible_versions": 32,
+      "status": "MATCH"
+    },
+    {
+      "package": "mysql2",
+      "origin": "2024-03-26T06:46:58.548Z",
+      "ghsa_id": "GHSA-4rch-2fh8-94vw",
+      "severity": "critical",
+      "eligible_versions": 32,
+      "status": "MATCH"
+    },
+    {
+      "package": "mysql2",
+      "origin": "2024-03-26T06:46:58.548Z",
+      "ghsa_id": "GHSA-fpw7-j2hg-69v5",
+      "severity": "critical",
+      "eligible_versions": 32,
+      "status": "MATCH"
+    },
+    {
+      "package": "mysql2",
+      "origin": "2024-03-26T06:46:58.548Z",
+      "ghsa_id": "GHSA-mqr2-w7wj-jjgr",
+      "severity": "moderate",
+      "eligible_versions": 32,
+      "status": "MATCH"
+    },
+    {
+      "package": "mysql2",
+      "origin": "2024-03-26T06:46:58.548Z",
+      "ghsa_id": "GHSA-pmh2-wpjm-fj45",
+      "severity": "high",
+      "eligible_versions": 32,
+      "status": "MATCH"
+    },
+    {
+      "package": "nanoid",
+      "origin": "2024-11-26T11:59:53.257Z",
+      "ghsa_id": "GHSA-mwcw-c2x4-8c55",
+      "severity": "moderate",
+      "eligible_versions": 6,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2023-09-25T14:34:18.281Z",
+      "ghsa_id": "GHSA-c59h-r6p8-q9wc",
+      "severity": "low",
+      "eligible_versions": 51,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2024-03-20T01:00:47.263Z",
+      "ghsa_id": "GHSA-77r5-gw3j-2mpf",
+      "severity": "high",
+      "eligible_versions": 41,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2024-03-20T01:00:47.263Z",
+      "ghsa_id": "GHSA-fr5h-rqp8-mj6g",
+      "severity": "high",
+      "eligible_versions": 41,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2024-09-20T00:39:58.231Z",
+      "ghsa_id": "GHSA-7gfc-8cq8-jh5f",
+      "severity": "high",
+      "eligible_versions": 28,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2024-09-20T00:39:58.231Z",
+      "ghsa_id": "GHSA-g77x-44xx-532m",
+      "severity": "moderate",
+      "eligible_versions": 28,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2024-12-26T18:34:09.738Z",
+      "ghsa_id": "GHSA-7m27-7ghc-44w9",
+      "severity": "moderate",
+      "eligible_versions": 39,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2024-12-26T18:34:09.738Z",
+      "ghsa_id": "GHSA-f82v-jwr5-mffw",
+      "severity": "critical",
+      "eligible_versions": 39,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-05-30T17:29:10.798Z",
+      "ghsa_id": "GHSA-67rr-84xm-4c7r",
+      "severity": "high",
+      "eligible_versions": 58,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-05-30T17:29:10.798Z",
+      "ghsa_id": "GHSA-r2fc-ccr8-96c4",
+      "severity": "low",
+      "eligible_versions": 58,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-09-23T16:32:59.229Z",
+      "ghsa_id": "GHSA-5j59-xgg2-r9c4",
+      "severity": "high",
+      "eligible_versions": 65,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-09-23T16:32:59.229Z",
+      "ghsa_id": "GHSA-9qr9-h5gf-34mp",
+      "severity": "critical",
+      "eligible_versions": 65,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-09-23T16:32:59.229Z",
+      "ghsa_id": "GHSA-mwv6-3258-q52c",
+      "severity": "high",
+      "eligible_versions": 65,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-09-23T16:32:59.229Z",
+      "ghsa_id": "GHSA-w37m-7fhw-fmv9",
+      "severity": "moderate",
+      "eligible_versions": 65,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-12-22T17:55:05.466Z",
+      "ghsa_id": "GHSA-3x4c-7xq6-9pq8",
+      "severity": "moderate",
+      "eligible_versions": 82,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-12-22T17:55:05.466Z",
+      "ghsa_id": "GHSA-5f7q-jpqc-wp7h",
+      "severity": "moderate",
+      "eligible_versions": 82,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-12-22T17:55:05.466Z",
+      "ghsa_id": "GHSA-9g9p-9gw9-jx7f",
+      "severity": "moderate",
+      "eligible_versions": 82,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-12-22T17:55:05.466Z",
+      "ghsa_id": "GHSA-ggv3-7p47-pfv8",
+      "severity": "moderate",
+      "eligible_versions": 82,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-12-22T17:55:05.466Z",
+      "ghsa_id": "GHSA-h25m-26qc-wcjf",
+      "severity": "high",
+      "eligible_versions": 82,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-12-22T17:55:05.466Z",
+      "ghsa_id": "GHSA-h27x-g6w4-24gq",
+      "severity": "moderate",
+      "eligible_versions": 82,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-12-22T17:55:05.466Z",
+      "ghsa_id": "GHSA-jcc7-9wpm-mj36",
+      "severity": "low",
+      "eligible_versions": 82,
+      "status": "MATCH"
+    },
+    {
+      "package": "next",
+      "origin": "2025-12-22T17:55:05.466Z",
+      "ghsa_id": "GHSA-mq59-m269-xvcx",
+      "severity": "moderate",
+      "eligible_versions": 82,
+      "status": "MATCH"
+    },
+    {
+      "package": "next-auth",
+      "origin": "2022-12-21T23:55:40.325Z",
+      "ghsa_id": "GHSA-7r7x-4c4q-c4qf",
+      "severity": "high",
+      "eligible_versions": 54,
+      "status": "MATCH"
+    },
+    {
+      "package": "qs",
+      "origin": "2025-12-29T22:05:45.479Z",
+      "ghsa_id": "GHSA-6rw7-vpxm-498p",
+      "severity": "moderate",
+      "eligible_versions": 2,
+      "status": "MATCH"
+    },
+    {
+      "package": "qs",
+      "origin": "2025-12-29T22:05:45.479Z",
+      "ghsa_id": "GHSA-w7fw-mjwx-w883",
+      "severity": "low",
+      "eligible_versions": 2,
+      "status": "MATCH"
+    },
+    {
+      "package": "svelte",
+      "origin": "2024-06-06T11:44:36.397Z",
+      "ghsa_id": "GHSA-8266-84wp-wv5c",
+      "severity": "moderate",
+      "eligible_versions": 26,
+      "status": "MATCH"
+    },
+    {
+      "package": "tar",
+      "origin": "2024-03-21T21:13:04.779Z",
+      "ghsa_id": "GHSA-f5x3-32g6-xq36",
+      "severity": "moderate",
+      "eligible_versions": 4,
+      "status": "MATCH"
+    },
+    {
+      "package": "tar",
+      "origin": "2025-09-23T16:59:22.393Z",
+      "ghsa_id": "GHSA-29xp-372q-xqph",
+      "severity": "moderate",
+      "eligible_versions": 3,
+      "status": "MATCH"
+    },
+    {
+      "package": "tar",
+      "origin": "2026-03-23T18:13:38.461Z",
+      "ghsa_id": "GHSA-vmf3-w455-68vh",
+      "severity": "moderate",
+      "eligible_versions": 15,
+      "status": "MATCH"
+    },
+    {
+      "package": "tar-fs",
+      "origin": "2025-01-14T20:05:48.631Z",
+      "ghsa_id": "GHSA-pq67-2wwv-3xjx",
+      "severity": "high",
+      "eligible_versions": 5,
+      "status": "MATCH"
+    },
+    {
+      "package": "tar-fs",
+      "origin": "2025-06-30T07:53:57.882Z",
+      "ghsa_id": "GHSA-vj76-c3g6-qr5v",
+      "severity": "high",
+      "eligible_versions": 9,
+      "status": "MATCH"
+    },
+    {
+      "package": "turbo",
+      "origin": "2026-03-31T23:54:35.354Z",
+      "ghsa_id": "GHSA-3qcw-2rhx-2726",
+      "severity": "low",
+      "eligible_versions": 46,
+      "status": "MATCH"
+    },
+    {
+      "package": "turbo",
+      "origin": "2026-03-31T23:54:35.354Z",
+      "ghsa_id": "GHSA-hcf7-66rw-9f5r",
+      "severity": "moderate",
+      "eligible_versions": 46,
+      "status": "MATCH"
+    },
+    {
+      "package": "undici",
+      "origin": "2022-12-08T16:42:48.538Z",
+      "ghsa_id": "GHSA-5r9g-qh6m-jxff",
+      "severity": "moderate",
+      "eligible_versions": 28,
+      "status": "MATCH"
+    },
+    {
+      "package": "undici",
+      "origin": "2022-12-08T16:42:48.538Z",
+      "ghsa_id": "GHSA-r6ch-mqf9-qc9w",
+      "severity": "high",
+      "eligible_versions": 28,
+      "status": "MATCH"
+    },
+    {
+      "package": "undici",
+      "origin": "2023-09-22T17:37:26.352Z",
+      "ghsa_id": "GHSA-wqq4-5wpv-mx2g",
+      "severity": "low",
+      "eligible_versions": 24,
+      "status": "MATCH"
+    },
+    {
+      "package": "undici",
+      "origin": "2023-12-22T09:34:44.521Z",
+      "ghsa_id": "GHSA-3787-6prv-h9w3",
+      "severity": "low",
+      "eligible_versions": 39,
+      "status": "MATCH"
+    },
+    {
+      "package": "undici",
+      "origin": "2023-12-22T09:34:44.521Z",
+      "ghsa_id": "GHSA-9f24-jqhm-jfcw",
+      "severity": "moderate",
+      "eligible_versions": 39,
+      "status": "MATCH"
+    },
+    {
+      "package": "undici",
+      "origin": "2024-03-27T09:34:48.861Z",
+      "ghsa_id": "GHSA-9qxr-qj54-h672",
+      "severity": "low",
+      "eligible_versions": 42,
+      "status": "MATCH"
+    },
+    {
+      "package": "undici",
+      "origin": "2024-03-27T09:34:48.861Z",
+      "ghsa_id": "GHSA-m4v8-wqvr-p9f7",
+      "severity": "low",
+      "eligible_versions": 42,
+      "status": "MATCH"
+    },
+    {
+      "package": "undici",
+      "origin": "2024-12-18T18:10:53.523Z",
+      "ghsa_id": "GHSA-c76h-2ccp-4975",
+      "severity": "moderate",
+      "eligible_versions": 44,
+      "status": "MATCH"
+    },
+    {
+      "package": "undici",
+      "origin": "2025-03-27T14:16:43.692Z",
+      "ghsa_id": "GHSA-cxrh-j4jr-qwg3",
+      "severity": "low",
+      "eligible_versions": 41,
+      "status": "MATCH"
+    },
+    {
+      "package": "unhead",
+      "origin": "2025-12-24T12:27:33.031Z",
+      "ghsa_id": "GHSA-5339-hvwr-7582",
+      "severity": "low",
+      "eligible_versions": 27,
+      "status": "MATCH"
+    },
+    {
+      "package": "unhead",
+      "origin": "2025-12-24T12:27:33.031Z",
+      "ghsa_id": "GHSA-g5xx-pwrp-g3fv",
+      "severity": "moderate",
+      "eligible_versions": 27,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2023-05-26T10:25:24.177Z",
+      "ghsa_id": "GHSA-353f-5xf4-qw67",
+      "severity": "high",
+      "eligible_versions": 51,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2023-12-15T15:53:11.369Z",
+      "ghsa_id": "GHSA-c24v-8rfc-w8vw",
+      "severity": "high",
+      "eligible_versions": 51,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2024-03-29T08:15:19.265Z",
+      "ghsa_id": "GHSA-8jhw-289h-jh2g",
+      "severity": "moderate",
+      "eligible_versions": 68,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2024-06-27T15:42:32.012Z",
+      "ghsa_id": "GHSA-64vr-g452-qvp3",
+      "severity": "moderate",
+      "eligible_versions": 60,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2024-06-27T15:42:32.012Z",
+      "ghsa_id": "GHSA-9cwx-2883-4wfx",
+      "severity": "moderate",
+      "eligible_versions": 60,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2024-12-26T02:23:38.440Z",
+      "ghsa_id": "GHSA-vg6x-rcgg-rjx6",
+      "severity": "moderate",
+      "eligible_versions": 61,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2024-12-26T02:23:38.440Z",
+      "ghsa_id": "GHSA-x574-m823-4x7w",
+      "severity": "moderate",
+      "eligible_versions": 61,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2025-03-31T09:29:31.991Z",
+      "ghsa_id": "GHSA-356w-63v5-8wf4",
+      "severity": "moderate",
+      "eligible_versions": 59,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2025-03-31T09:29:31.991Z",
+      "ghsa_id": "GHSA-4r4m-qw57-chr8",
+      "severity": "moderate",
+      "eligible_versions": 59,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2025-03-31T09:29:31.991Z",
+      "ghsa_id": "GHSA-859w-5945-r5v3",
+      "severity": "moderate",
+      "eligible_versions": 59,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2025-03-31T09:29:31.991Z",
+      "ghsa_id": "GHSA-xcj6-pq6g-qj4x",
+      "severity": "moderate",
+      "eligible_versions": 59,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2025-09-22T05:54:41.227Z",
+      "ghsa_id": "GHSA-93m4-6634-74q7",
+      "severity": "moderate",
+      "eligible_versions": 75,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2026-03-26T06:14:20.929Z",
+      "ghsa_id": "GHSA-4w7w-66w2-5vf9",
+      "severity": "moderate",
+      "eligible_versions": 61,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2026-03-26T06:14:20.929Z",
+      "ghsa_id": "GHSA-c27g-q93r-2cwf",
+      "severity": "high",
+      "eligible_versions": 61,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2026-03-26T06:14:20.929Z",
+      "ghsa_id": "GHSA-fx2h-pf6j-xcff",
+      "severity": "high",
+      "eligible_versions": 61,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2026-03-26T06:14:20.929Z",
+      "ghsa_id": "GHSA-p9ff-h696-f583",
+      "severity": "high",
+      "eligible_versions": 61,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2026-03-26T06:14:20.929Z",
+      "ghsa_id": "GHSA-v2wj-q39q-566r",
+      "severity": "high",
+      "eligible_versions": 61,
+      "status": "MATCH"
+    },
+    {
+      "package": "vite",
+      "origin": "2026-03-26T06:14:20.929Z",
+      "ghsa_id": "GHSA-v6wh-96g9-6wx3",
+      "severity": "moderate",
+      "eligible_versions": 61,
+      "status": "MATCH"
+    },
+    {
+      "package": "vue",
+      "origin": "2024-09-27T15:19:47.312Z",
+      "ghsa_id": "GHSA-5j4c-8p2g-v4jx",
+      "severity": "low",
+      "eligible_versions": 61,
+      "status": "MATCH"
+    },
+    {
+      "package": "webpack",
+      "origin": "2024-06-19T16:21:49.176Z",
+      "ghsa_id": "GHSA-4vvj-4cpr-p986",
+      "severity": "moderate",
+      "eligible_versions": 10,
+      "status": "MATCH"
+    },
+    {
+      "package": "ws",
+      "origin": "2024-06-16T14:49:10.217Z",
+      "ghsa_id": "GHSA-3h5v-q93c-6h6q",
+      "severity": "high",
+      "eligible_versions": 11,
+      "status": "MATCH"
+    },
+    {
+      "package": "zod",
+      "origin": "2023-08-19T00:15:29.521Z",
+      "ghsa_id": "GHSA-m95q-7qp3-xv42",
+      "severity": "low",
+      "eligible_versions": 15,
+      "status": "MATCH"
+    }
+  ]
+}
